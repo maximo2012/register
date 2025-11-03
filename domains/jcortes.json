@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "maximo2012",
+    "email": "juan.c.cortes@gmail.com"
+  },
+  "records": {
+    "A": "144.22.62.171"  // Reemplaza con tu IP pública IPv4
+  },
+  "proxied": true
+}
